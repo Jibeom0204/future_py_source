@@ -151,7 +151,7 @@ class MpgModel(nn.Module):
         #     return self.net(inputs) # 선언과 동시에 각 노드에 사용되는 활성화 함수를 처리해주는 방식과 연동
 
 
-model=MpgModel()# 모델에 인스턴스 -> 무슨 의미
+model=MpgModel()# 모델에 인스턴스 -> 클래스를 실체화 하여 객체 생성
 print(model)
 print("전체 파라미터 수: ", sum(p.numel() for p in model.parameters()
                          if p.requires_grad))
